@@ -1,0 +1,170 @@
+# Student Management System
+
+## Overview
+
+The Student Management System is a Python-based application that uses a MySQL database to manage student records. It allows users to perform basic CRUD (Create, Read, Update, Delete) operations through a simple menu-driven interface.
+
+---
+
+## Features
+
+* Add a new student
+* View all student records
+* Search a student by ID
+* Update student details
+* Delete a student record
+* Simple command-line interface
+* MySQL database integration
+
+---
+
+## Technologies Used
+
+* Python 3
+* MySQL
+* MySQL Connector for Python
+
+---
+
+## Project Structure
+
+```
+StudentManagement/
+│
+├── database.py
+├── student.py
+├── main.py
+└── README.md
+```
+
+---
+
+## Database Setup
+
+### Step 1: Create the Database
+
+Run the following SQL commands in MySQL Workbench or the MySQL command line.
+
+```sql
+CREATE DATABASE student_management;
+
+USE student_management;
+
+CREATE TABLE students (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100),
+    age INT,
+    department VARCHAR(100),
+    marks FLOAT
+);
+```
+
+---
+
+## Installation
+
+1. Install Python 3.
+2. Install MySQL Server and MySQL Workbench.
+3. Clone or download this project.
+4. Install the required Python package.
+
+```bash
+pip install mysql-connector-python
+```
+
+5. Open `database.py` and update your MySQL password.
+
+```python
+password = "YOUR_PASSWORD"
+```
+
+---
+
+## Running the Project
+
+Open a terminal inside the project folder and run:
+
+```bash
+python main.py
+```
+
+---
+
+## Menu Options
+
+```
+1. Add Student
+2. View Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Exit
+```
+
+---
+
+## Example
+
+```
+===== STUDENT MANAGEMENT SYSTEM =====
+
+1. Add Student
+2. View Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Exit
+
+Enter Choice: 1
+
+Enter Name: John
+Enter Age: 20
+Enter Department: CSE
+Enter Marks: 92
+
+Student Added Successfully!
+```
+
+---
+
+## Future Enhancements
+
+* Admin login system
+* Student attendance management
+* Grade calculation
+* Export records to Excel or PDF
+* Graphical User Interface (Tkinter)
+* Student photo upload
+* Course and fee management
+
+---
+
+## Learning Outcomes
+
+This project demonstrates:
+
+* Python programming
+* Modular programming
+* Functions and modules
+* MySQL database connectivity
+* SQL CRUD operations
+* Database management
+* Basic software development practices
+
+---
+
+## Author
+
+**Name:** *Your Name*
+
+**Course:** Bachelor of Engineering (Computer Science)
+
+**Project:** Student Management System using Python and MySQL
+
+**Year:** 2026
+
+---
+
+## License
+
+This project is created for educational and learning purposes. You are free to modify and improve it for personal or academic use.
